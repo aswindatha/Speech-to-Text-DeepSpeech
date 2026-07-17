@@ -1,0 +1,22 @@
+__pycache__/
+*.pyc
+venv/
+.env
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Large training data (6.2GB)
+train-data/
+
+# Model files (180MB+)
+*.pbmm
+*.scorer
+*.tflite
+
+# Test audio
+test-audio/
+*.flac
+*.wav
